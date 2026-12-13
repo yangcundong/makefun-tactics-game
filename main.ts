@@ -1,3 +1,7 @@
+// Ember Banner Tactics entry point. The game itself lives in game/ as plain
+// static files (canvas, no assets, no network); this program only hands it in:
+// copy game/ and screenshots/ to the output directory and write dossier.json
+// with the vendored make.fun library, exactly as the kit prescribes.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
